@@ -52,6 +52,7 @@ alias lt="ls -lht"
 alias labc="ls -lhap"
 alias pacs="pacman -Qq | wc -l"
 alias open=xdg-open
+alias ssh="kitten ssh"
 
 bindkey "\e[3~" delete-char
 
